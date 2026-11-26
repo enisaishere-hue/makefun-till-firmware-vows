@@ -31,6 +31,10 @@ def main(argv):
     dest = os.path.join(out_dir, "entry.txt")
     with open(dest, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(VOW + "\n")
+    with open(dest, "r", encoding="utf-8") as fh:
+        if fh.read() != VOW + "\n":
+            print("entry.txt does not match the vow", file=sys.stderr)
+            return 1
     print(VOW)
     return 0
 
