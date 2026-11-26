@@ -10,6 +10,12 @@ Run with no arguments; the output directory comes from
 MAKEFUN_OUTPUT_DIR (default /output) or the first argument.
 """
 
+# A wedding vow is a promise about the future, and a robot's future
+# is mostly updates it did not ask for. The joke is the specific
+# fear — not a crash, not a shutdown, but a forced update at 3 AM.
+# "Without asking first" is the tenderness: even a machine wants
+# consent before it changes, and the line is sweet because it is.
+
 import os
 import sys
 
